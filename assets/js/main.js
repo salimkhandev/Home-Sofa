@@ -219,7 +219,7 @@ function renderHeroSlider() {
     const activeSlides = state.heroSlides.filter(slide => slide.active).sort((a, b) => a.order - b.order);
     
     heroSlider.innerHTML = activeSlides.map((slide, index) => `
-        <div class="hero-slide ${index === 0 ? 'active' : ''}" data-slide="${index}">
+        <div class="hero-slide ${index === 0 ? 'active' : ''}" data-slide="${index}" style="background-image: url('${slide.image}')">
             <div class="hero-content">
                 <span class="hero-badge">${slide.badge}</span>
                 <h2 class="hero-title">${slide.title}</h2>
